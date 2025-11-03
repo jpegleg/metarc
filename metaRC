@@ -774,3 +774,6 @@ yaml2json() {
   python3 -c 'import yaml,json; print(json.dumps(yaml.safe_load(open("convert.yml")), indent=2))' ||
   python -c 'import yaml,pprint;pprint.pprint(yaml.load(open("convert.yml").read()))'
 }
+
+# Source the Cargo environment by defualt, comment it out if not used
+source ~/.cargo/env 2>/dev/null
