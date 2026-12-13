@@ -212,7 +212,7 @@ alias mlseedextract='openssl pkey -provparam ml-dsa.output_formats=seed-only -in
 alias slh256f='openssl genpkey -algorithm SLH-DSA-SHAKE-256f'
 alias slh128f='openssl genpkey -algorithm SLH-DSA-SHAKE-128f'
 alias slh256s='openssl genpkey -algorithm SLH-DSA-SHAKE-256s'
-alias slh1282='openssl genpkey -algorithm SLH-DSA-SHAKE-1282'
+alias slh128s='openssl genpkey -algorithm SLH-DSA-SHAKE-128s'
 
 alias gendh2048='openssl dhparam -out /etc/dhparam-2048 2048'
 alias gendh4096='openssl dhparam -out /etc/dhparam-4096 4096'
